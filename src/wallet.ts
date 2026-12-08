@@ -6,8 +6,8 @@ import {
   MidnightWalletProvider,
   syncWallet as testkitSyncWallet,
   type WalletSeeds,
-} from '@midnight-ntwrk/testkit-js';
-import { LedgerParameters } from '@midnight-ntwrk/midnight-js-protocol/v9';
+} from '@midnightntwrk/testkit-js';
+import { LedgerParameters } from '@midnightntwrk/midnight-js-protocol/v9';
 import type { UnshieldedKeystore } from '@midnightntwrk/wallet-sdk';
 import type { Logger } from 'pino';
 

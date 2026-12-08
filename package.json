@@ -20,14 +20,15 @@
     "validate": "yarn env:up && yarn wait:dust && yarn test:local; status=$?; yarn env:down; exit $status"
   },
   "dependencies": {
-    "@midnight-ntwrk/midnight-js-protocol": "5.0.0",
-    "@midnight-ntwrk/midnight-js-http-client-proof-provider": "5.0.0",
-    "@midnight-ntwrk/midnight-js-indexer-public-data-provider": "5.0.0",
-    "@midnight-ntwrk/midnight-js-level-private-state-provider": "5.0.0",
-    "@midnight-ntwrk/midnight-js-node-zk-config-provider": "5.0.0",
-    "@midnight-ntwrk/midnight-js-contracts": "5.0.0",
-    "@midnight-ntwrk/testkit-js": "5.0.0",
-    "@midnight-ntwrk/wallet-sdk": "2.0.0",
+    "@midnightntwrk/midnight-js-contracts": "6.0.0",
+    "@midnightntwrk/midnight-js-http-client-proof-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-indexer-public-data-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-level-private-state-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-node-zk-config-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-protocol": "6.0.0",
+    "@midnightntwrk/midnight-js-types": "6.0.0",
+    "@midnightntwrk/testkit-js": "6.0.0",
+    "@midnightntwrk/wallet-sdk": "2.0.1",
     "axios": "^1.15.0",
     "pino": "^9.0.0",
     "pino-pretty": "^13.0.0",
@@ -42,11 +43,8 @@
     "vite-node": "^6.0.0",
     "vitest": "^4.1.11"
   },
-  "resolutions": {
-    "@midnight-ntwrk/wallet-sdk": "1.2.0"
-  },
   "packageManager": "yarn@1.22.22",
   "resolutions": {
-    "effect": "3.22.4"
+    "effect": "3.22.6"
   }
 }

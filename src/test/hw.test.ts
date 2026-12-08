@@ -3,12 +3,12 @@ import { WebSocket } from 'ws';
 import {
   deployContract,
   submitCallTx,
-} from '@midnight-ntwrk/midnight-js-contracts';
-import { ContractState, type ContractAddress } from '@midnight-ntwrk/midnight-js-protocol/v9/compact-runtime';
+} from '@midnightntwrk/midnight-js-contracts';
+import { ContractState, type ContractAddress } from '@midnightntwrk/midnight-js-protocol/v9/compact-runtime';
 import {
   type EnvironmentConfiguration,
   waitForFunds,
-} from '@midnight-ntwrk/testkit-js';
+} from '@midnightntwrk/testkit-js';
 import pino from 'pino';
 
 import { getConfig } from '../config.js';

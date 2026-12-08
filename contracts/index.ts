@@ -1,4 +1,4 @@
-import { CompiledContract } from '@midnight-ntwrk/midnight-js-protocol/v9/compact-js';
+import { CompiledContract } from '@midnightntwrk/midnight-js-protocol/v9/compact-js';
 import path from 'node:path';
 
 export {
