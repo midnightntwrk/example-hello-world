@@ -19,7 +19,7 @@
 // the first tx fails with Wallet.InsufficientFunds. This script improves the CI workflow.
 
 import pino from 'pino';
-import type { EnvironmentConfiguration } from '@midnight-ntwrk/testkit-js';
+import type { EnvironmentConfiguration } from '@midnightntwrk/testkit-js';
 import { firstValueFrom, throwError } from 'rxjs';
 import { filter, take, tap, timeout } from 'rxjs/operators';
 import { getConfig } from '../src/config.js';
